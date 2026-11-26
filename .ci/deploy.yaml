@@ -19,6 +19,12 @@ spec:
           image: ghcr.io/emilburzo/fit-file-compare:SHORT_SHA
           ports:
             - containerPort: 8080
+          # Keep serving until the ingress has dropped this pod's endpoint; without
+          # it, a rollout answers some requests with a 502 or a 504.
+          lifecycle:
+            preStop:
+              sleep:
+                seconds: 5
           readinessProbe:
             httpGet:
               path: /
