@@ -1,7 +1,5 @@
 .git
 .github
-.ci
-.gitea
 tests
 *.fit
 README.md
