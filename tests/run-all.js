@@ -8,6 +8,7 @@ const SUITES = [
   'test3.js',       // zoom/pan gestures, both-series tooltip, agreement table
   'test4_sync.js',  // chart-to-chart + map highlight sync
   'test5_theme.js', // light/dark/auto theming
+  'test6_vendor.js', // the shipped libraries: cache busting, crafted files
 ];
 
 let failed = 0;

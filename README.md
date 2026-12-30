@@ -47,3 +47,9 @@ is the OpenStreetMap map tiles.
 - `vendor/` — Leaflet, Chart.js, and the bundled `fit-file-parser`
   (`vendor/fit-parser.js`, an esbuild IIFE that exposes `window.FitParser`)
 
+To update a library, replace its file in `vendor/` with the minified UMD build from npm and change its `?v=` in
+`index.html`: browsers keep `vendor/` for 30 days. The parser is bundled from:
+
+    echo 'import F from "fit-file-parser"; window.FitParser = F;' > entry.js
+    npx esbuild entry.js --bundle --minify --format=iife --outfile=vendor/fit-parser.js
+
