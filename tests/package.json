@@ -8,8 +8,8 @@
     "gen:fixtures": "node generate-fixtures.mjs"
   },
   "devDependencies": {
-    "@garmin/fitsdk": "^21.208.0",
+    "@garmin/fitsdk": "^21.223.0",
     "fit-file-parser": "^3.0.2",
-    "playwright": "^1.49.0"
+    "playwright": "^1.66.1"
   }
 }
